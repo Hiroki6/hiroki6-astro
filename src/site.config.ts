@@ -7,7 +7,7 @@ const config: SiteConfig = {
     'Security research, CTF writeups, and backend engineering',
   author: 'Hiroki Fujino',
   tags: ['Security', 'Backend engineering', 'Malware', 'CTF'],
-  socialCardAvatarImage: './src/content/small.jpg',
+  socialCardAvatarImage: './src/assets/images/poppy.jpg',
   font: 'JetBrains Mono Variable',
   pageSize: 6,
   trailingSlashes: false,
