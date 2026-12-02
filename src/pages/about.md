@@ -3,11 +3,9 @@ layout: '~/layouts/MarkdownLayout.astro'
 title: About Me
 ---
 
-![explore](../assets/images/me.jpg)
-
 ## Hiroki Fujino
-Software developer, mainly developing the back end of web applications. 
-Living in Berlin since 2019.
+
+![explore](../assets/images/me.jpg)
 
 ### Certificates
 
@@ -21,5 +19,9 @@ Living in Berlin since 2019.
 - [picoCTF 2025](https://github.com/Hiroki6/ctf-writeups/tree/main/picoCTF-2025)
 - [CryptoCTF 2025](https://github.com/Hiroki6/ctf-writeups/tree/main/CryptoCTF-2025)
 - [Holmes CTF 2025](https://github.com/Hiroki6/ctf-writeups/tree/main/Holmes-CTF-2025)
+
+### CVEs
+
+- [CVE-2026-120488](https://www.cve.org/CVERecord?id=CVE-2026-120488) ([GitHub Report](https://github.com/laradashboard/laradashboard/security/advisories/GHSA-9gg9-jh9p-fw37))
 
 [source code](https://github.com/Hiroki6/hiroki6-astro)
